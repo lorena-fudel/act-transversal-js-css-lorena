@@ -1,0 +1,141 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: monospace;
+}
+
+body {
+  background: black;
+  color: #dee0de;
+  min-height: 100vh;
+}
+
+/* NAV estilo CMD */
+nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 0.5rem;
+  border-bottom: 2px solid #d0d3d0;
+  background: black;
+  position: fixed;
+  top: 0;
+  width: 100%;
+}
+
+nav button {
+  background: black;
+  border: 1px solid #dee0de;
+  color: #dee0de;
+  padding: 0.6rem 1.2rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+nav button:hover {
+  background: #dee0de;
+  color: black;
+}
+
+/* Contenido */
+main {
+  padding: 8rem 2rem 2rem;
+  text-align: center;
+}
+
+/* Caja tipo terminal */
+.terminal-box {
+  margin-top: 2rem;
+  background: black;
+  border: 2px solid #dee0de;
+  padding: 1.5rem;
+  color: #dee0de;
+  text-align: left;
+  width: 90%;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 4px 4px 0px #dee0de;
+  white-space: pre-wrap;
+  min-height: 150px;
+}
+
+
+/* Botón de cerrar */
+.cerrar {
+  margin-top: 1.5rem;
+  background: black;
+  border: 1px solid #dee0de;
+  color: #dee0de;
+  padding: 0.6rem 1.2rem;
+  cursor:pointer;
+  transition: 0.3s;
+}
+
+.cerrar:hover {
+  background: #dee0de;
+  color: black;
+}
+
+footer{
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: black;
+  border-top: 2px solid#dee0de;
+  color: #dee0de;
+  text-align: center;
+  padding: 1rem;
+  z-index: 999;
+}
+
+/* ===== RESPONSIVE ===== */
+
+/* Pantallas pequeñas (<768px) */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column; /* botones apilados verticalmente */
+    align-items: stretch;
+  }
+
+  nav button {
+    width: 90%;
+    margin: 0.3rem auto;
+    font-size: 0.95rem;
+  }
+
+  main {
+    padding: 10rem 1rem 6rem; /* más espacio arriba para nav */
+  }
+
+  .terminal-box {
+    margin-top: 14rem;
+    width: 95%;
+    padding: 1rem;
+    font-size: 0.95rem;
+  }
+
+  .cerrar {
+    width: 50%;
+    font-size: 0.95rem;
+  }
+}
+
+/* Pantallas muy pequeñas (<480px) */
+@media (max-width: 480px) {
+  nav button {
+    font-size: 0.85rem;
+    padding: 0.5rem;
+  }
+
+  .terminal-box {
+    font-size: 0.85rem;
+  }
+
+  .cerrar {
+    width: 60%;
+    font-size: 0.85rem;
+  }
+}
